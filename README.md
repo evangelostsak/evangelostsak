@@ -20,9 +20,9 @@
 ## 🚀 Quick Intro
 
       
-☁️ DevSecOps Team Lead, designing and operating secure, cloud-native infrastructure on AWS and Open-Source self managed resources      
-🔐 Practical experience integrating security controls into cloud infrastructure and automation workflows      
-🛠️ Building and maintaining CI/CD pipelines, infrastructure automation, IaC Testing + Bootstrapping with Ansible     
+☁️ DevSecOps Team Lead, designing and operating secure, cloud-native infrastructure on AWS and Open-Source self-hosted Services.      
+🔐 Practical experience integrating security controls into cloud infrastructure and automation workflows.      
+🛠️ Building and maintaining secure, end-to-end tested CI/CD pipelines, Infrastructure automation and Deployment testing.   
 
 </div>
 
